@@ -1,0 +1,14 @@
+# Reference for the Koyeb control panel. Koyeb builds from the Dockerfile at
+# the repo root; these are the values to set in the UI.
+app: servicing-agent
+service:
+  name: web
+  type: web
+  instance_type: free
+  regions: [was]
+  ports:
+    - port: 8000
+      protocol: http
+  health_check:
+    http:
+      path: /api/health

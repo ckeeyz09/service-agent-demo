@@ -1,0 +1,5 @@
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+# Optional. Only needed if you set COMPOSER=claude to use the language layer.
+anthropic>=0.40
